@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://younesfatahpour.ir/sitemap.xml
