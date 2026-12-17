@@ -319,6 +319,10 @@ section{padding:58px 0}
 .role-card .org{color:var(--gold);font-size:14px;font-weight:700}
 .role-card h3{margin:4px 0;font-size:21px}
 .role-card p{color:var(--muted);margin:0}
+.role-card{display:flex;gap:16px;align-items:flex-start}
+.role-thumb{width:92px;height:92px;flex:0 0 92px;object-fit:cover;border-radius:14px;border:1px solid rgba(201,164,92,.45)}
+.edu-thumb{width:100%;height:118px;object-fit:cover;border-radius:12px;margin-bottom:14px;border:1px solid rgba(201,164,92,.35);display:block}
+@media(max-width:480px){.role-thumb{width:72px;height:72px;flex-basis:72px}.role-card{gap:12px}}
 /* Library */
 #library{background:linear-gradient(180deg,#171009,#100c08 30%,#0d0f13);border-block:1px solid rgba(201,164,92,.25)}
 .tools{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 8px}
@@ -463,10 +467,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="education" style="padding-top:10px"><div class="wrap">
 <div class="sec-head"><p class="eyebrow">تحصیلات و تخصص</p><h2>دانش مهندسی، نگاه میان‌رشته‌ای</h2></div>
 <div class="edu-grid">
-<div class="card edu"><span class="num">01</span><span>رشته</span><strong>مهندسی فولاد</strong></div>
-<div class="card edu"><span class="num">02</span><span>مدرک</span><strong>کارشناسی ارشد مکاترونیک</strong></div>
-<div class="card edu"><span class="num">03</span><span>گرایش</span><strong>طراحی و ساخت ربات</strong></div>
-<div class="card edu"><span class="num">04</span><span>تدریس</span><strong>دانشگاه شیخ بهایی اصفهان</strong></div>
+<div class="card edu"><img class="edu-thumb" src="assets/edu-steel-melting.jpg" alt="ذوب و ریخته‌گری فولاد مذاب در کارخانه فولاد" loading="lazy"><span class="num">01</span><span>رشته</span><strong>مهندسی فولاد</strong></div>
+<div class="card edu"><img class="edu-thumb" src="assets/edu-mechatronics-lab.jpg" alt="بازوی رباتیک و سامانه خودکار در آزمایشگاه مکاترونیک" loading="lazy" style="object-position:right center"><span class="num">02</span><span>مدرک</span><strong>کارشناسی ارشد مکاترونیک</strong></div>
+<div class="card edu"><img class="edu-thumb" src="assets/edu-industrial-robot.jpg" alt="ربات صنعتی طراحی‌شده در کارگاه مهندسی" loading="lazy"><span class="num">03</span><span>گرایش</span><strong>طراحی و ساخت ربات</strong></div>
+<div class="card edu"><img class="edu-thumb" src="assets/edu-teaching.jpg" alt="تدریس مهندسی در کلاس دانشگاه" loading="lazy"><span class="num">04</span><span>تدریس</span><strong>دانشگاه شیخ بهایی اصفهان</strong></div>
 </div>
 <p style="color:var(--muted);max-width:80ch">پیوند دانش مهندسی فولاد با مکاترونیک و طراحی و ساخت ربات، تجربهٔ صنعتی را به موضوع‌هایی مانند کنترل، حسگرها و هوشمندسازی خط تولید وصل می‌کند.</p>
 </div></section>
@@ -474,11 +478,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="roles" style="padding-top:10px"><div class="wrap">
 <div class="sec-head"><p class="eyebrow">سوابق حرفه‌ای</p><h2>مسئولیت‌های صنعتی و دانشگاهی</h2><p>سوابق درج‌شده در صفحهٔ مرجع در شرکت فولاد اکسین، صنعت فولاد و دانشگاه.</p></div>
 <div class="roles">
-<div class="card role-card"><span class="org">۰۱ · شرکت فولاد اکسین</span><h3>مشاور مدیرعامل</h3><p>مشاوره در تصمیم‌های راهبردی شرکت و همراهی مدیریت ارشد در مسیر توسعهٔ تولید ورق عریض.</p></div>
-<div class="card role-card"><span class="org">۰۲ · شرکت فولاد اکسین</span><h3>رئیس گزارشات</h3><p>طراحی و هدایت نظام گزارش‌دهی مدیریتی؛ تبدیل داده‌های تولید و فروش به گزارش‌هایی برای تصمیم‌گیری دقیق.</p></div>
-<div class="card role-card"><span class="org">۰۳ · صنعت فولاد</span><h3>سرپرست ساخت و بومی‌سازی</h3><p>هدایت پروژه‌های ساخت داخل قطعات و تجهیزات خط تولید و کاهش وابستگی به واردات.</p></div>
-<div class="card role-card"><span class="org">۰۴ · شرکت فولاد اکسین</span><h3>مشاور در تعاونی‌های مسکن و مصرف</h3><p>مشاوره در امور رفاهی کارکنان، از تأمین مسکن تا سبد مصرف خانواده‌های صنعت فولاد.</p></div>
-<div class="card role-card"><span class="org">۰۵ · دانشگاه شیخ بهایی اصفهان</span><h3>تدریس دانشگاهی</h3><p>انتقال تجربهٔ صنعت به کلاس درس و پیوند دانشگاه با مسئله‌های واقعی تولید.</p></div>
+<div class="card role-card"><img class="role-thumb" src="assets/role-wide-plate-line.jpg" alt="خط تولید ورق عریض فولادی در کارخانه" loading="lazy"><div><span class="org">۰۱ · شرکت فولاد اکسین</span><h3>مشاور مدیرعامل</h3><p>مشاوره در تصمیم‌های راهبردی شرکت و همراهی مدیریت ارشد در مسیر توسعهٔ تولید ورق عریض.</p></div></div>
+<div class="card role-card"><img class="role-thumb" src="assets/role-management-dashboard.jpg" alt="داشبورد گزارش‌ها و نمودارهای مدیریتی روی لپ‌تاپ" loading="lazy"><div><span class="org">۰۲ · شرکت فولاد اکسین</span><h3>رئیس گزارشات</h3><p>طراحی و هدایت نظام گزارش‌دهی مدیریتی؛ تبدیل داده‌های تولید و فروش به گزارش‌هایی برای تصمیم‌گیری دقیق.</p></div></div>
+<div class="card role-card"><img class="role-thumb" src="assets/role-localization-machining.jpg" alt="ساخت قطعه صنعتی با ماشین تراش در کارگاه ساخت داخل" loading="lazy"><div><span class="org">۰۳ · صنعت فولاد</span><h3>سرپرست ساخت و بومی‌سازی</h3><p>هدایت پروژه‌های ساخت داخل قطعات و تجهیزات خط تولید و کاهش وابستگی به واردات.</p></div></div>
+<div class="card role-card"><img class="role-thumb" src="assets/role-employee-housing.jpg" alt="ساختمان‌های مسکونی در حال ساخت برای تأمین مسکن کارکنان" loading="lazy"><div><span class="org">۰۴ · شرکت فولاد اکسین</span><h3>مشاور در تعاونی‌های مسکن و مصرف</h3><p>مشاوره در امور رفاهی کارکنان، از تأمین مسکن تا سبد مصرف خانواده‌های صنعت فولاد.</p></div></div>
+<div class="card role-card"><img class="role-thumb" src="assets/role-teaching.jpg" alt="تدریس در کلاس دانشگاه در برابر دانشجویان" loading="lazy"><div><span class="org">۰۵ · دانشگاه شیخ بهایی اصفهان</span><h3>تدریس دانشگاهی</h3><p>انتقال تجربهٔ صنعت به کلاس درس و پیوند دانشگاه با مسئله‌های واقعی تولید.</p></div></div>
 </div></div></section>
 
 <section class="contact" id="contact"><div class="wrap">
