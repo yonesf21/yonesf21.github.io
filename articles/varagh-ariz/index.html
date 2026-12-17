@@ -115,6 +115,10 @@ section{padding:58px 0}
 .role-card .org{color:var(--gold);font-size:14px;font-weight:700}
 .role-card h3{margin:4px 0;font-size:21px}
 .role-card p{color:var(--muted);margin:0}
+.role-card{display:flex;gap:16px;align-items:flex-start}
+.role-thumb{width:92px;height:92px;flex:0 0 92px;object-fit:cover;border-radius:14px;border:1px solid rgba(201,164,92,.45)}
+.edu-thumb{width:100%;height:118px;object-fit:cover;border-radius:12px;margin-bottom:14px;border:1px solid rgba(201,164,92,.35);display:block}
+@media(max-width:480px){.role-thumb{width:72px;height:72px;flex-basis:72px}.role-card{gap:12px}}
 /* Library */
 #library{background:linear-gradient(180deg,#171009,#100c08 30%,#0d0f13);border-block:1px solid rgba(201,164,92,.25)}
 .tools{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 8px}
